@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16624a">
+<title>FotoFix – Download</title>
+<style>
+  :root { --ink:#16181a; --muted:#6b7075; --line:#dcdcda; --accent:#16624a; --bg:#f4f4f2; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.5; }
+  main { max-width: 560px; margin: 0 auto; padding: 40px 20px 64px; }
+  .logo { width:72px; height:72px; border-radius:18px; background:var(--accent); display:grid; place-items:center; margin-bottom:22px; }
+  h1 { font-size: 30px; letter-spacing:-0.02em; margin:0 0 6px; }
+  .sub { color:var(--muted); margin:0 0 26px; }
+  .btn { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:18px; padding:18px; border-radius:14px; }
+  .meta { text-align:center; color:var(--muted); font-size:13px; margin:10px 0 34px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-bottom:14px; }
+  h2 { font-size:15px; margin:0 0 10px; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); }
+  ol, ul { margin:0; padding-left:20px; }
+  li { margin-bottom:8px; }
+  code { background:var(--bg); padding:1px 5px; border-radius:4px; font-size:13px; }
+  .warn { border-left:3px solid #b8891b; }
+  footer { color:var(--muted); font-size:12px; margin-top:26px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M9 2h6l7 4.2-2 4-3-1.1V22H7V9.1L4 10.2 2 6.2 9 2Z" fill="#fff"/>
+    </svg>
+  </div>
+
+  <h1>FotoFix</h1>
+  <p class="sub">Fotos für Vinted aufbereiten: freistellen, gerade rücken, weißer Studio-Hintergrund.</p>
+
+  <a class="btn" href="./fotofix.apk" download>APK herunterladen</a>
+  <p class="meta">Version 1.0 · 13.12.2026 · ca. 0,3 MB · Android 10 oder neuer</p>
+
+  <div class="card">
+    <h2>Installieren</h2>
+    <ol>
+      <li>Oben auf <strong>APK herunterladen</strong> tippen.</li>
+      <li>Die Datei in der Benachrichtigung oder im Ordner <code>Downloads</code> antippen.</li>
+      <li>Android fragt nach: „Installation aus dieser Quelle erlauben“ → erlauben.</li>
+      <li>„Trotzdem installieren“ wählen. Die App ist selbst signiert, deshalb die Warnung.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>So arbeitet die App</h2>
+    <ul>
+      <li><strong>Freistellen</strong> läuft auf dem Handy. Das Foto verlässt das Gerät nicht.</li>
+      <li><strong>Automatisch gerade</strong> dreht das Teil am engsten Rand aus und zentriert es.</li>
+      <li><strong>KI-Restyle</strong> legt das Teil neu hin. Dafür braucht es ein kostenloses Cloudflare-Konto; Account-ID und Token kommen in die Einstellungen der App.</li>
+    </ul>
+  </div>
+
+  <div class="card warn">
+    <h2>Erster Start</h2>
+    <p style="margin:0">Beim ersten Freistellen lädt die App einmalig rund 56 MB Modell-Daten. Danach liegt das Modell im Zwischenspeicher und es geht offline.</p>
+  </div>
+
+  <footer>Private App, kein Play Store. Nur für den eigenen Gebrauch.</footer>
+</main>
+</body>
+</html>
